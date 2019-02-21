@@ -1,6 +1,19 @@
 In this section, you can read all about the course of the project, from the beginning till the end.
 This includes meetings contents, work progress, etc.
 
+* [August 2018](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#august-2018)
+
+* [October 2018](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#october-2018)
+
+* [November 2018](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#november-2018)
+
+* [December 2018](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#december-2018)
+
+* [January 2019](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#january-2019)
+
+* [February 2019](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#february-2019)
+
+
 ## August 2018
 ### 15/8/2018
 **Meeting:**
