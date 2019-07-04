@@ -13,6 +13,14 @@ This includes meetings contents, work progress, etc.
 
 * [February 2019](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#february-2019)
 
+* [March 2019](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#March-2019)
+
+* [April 2019](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#April-2019)
+
+* [May 2019](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#May-2019)
+
+* [June 2019](https://github.com/SeifAldenFarhan/Tagging-images-by-the-most-inclusive-category/wiki/Project-Diary/_edit#June-2019)
+
 
 ## August 2018
 ### 15/8/2018
@@ -32,7 +40,7 @@ This includes meetings contents, work progress, etc.
 
 **Content:** First meeting to take a step forward, We talked about the project and what the national library needs, and we 
  talked about Yonatan Yadid's [projrct](https://github.com/yonatan-y/pictures-tagging).
-First understanding of what will be done, and which tools and technology I have to use and I should learn.
+First, Understanding of what will be done, and which tools and technology I have to use and I should learn.
 
 ### 5-30/10/2018
 I learned python language, And I understood Yonatan's project.
@@ -59,3 +67,11 @@ Also, Installing Elasticsearch over a Linux system.
 
 ## February 2019
 I worked on an alpha report.
+
+## March 2019
+
+## April 2019
+
+## May 2019
+
+## June 2019
